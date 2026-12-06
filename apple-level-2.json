@@ -1,7 +1,7 @@
 {
   "name": "Apple — Level 2",
   "description": "Food collection game. Apple, level 2.",
-  "image": "https://example.com/apple-level-2.png",
+  "image": "https://raw.githubusercontent.com/konkursandrew-eng/food-nft-metadata/main/images/apple-level-2.png",
   "attributes": [
     {
       "trait_type": "Level",
