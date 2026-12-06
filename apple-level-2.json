@@ -1,0 +1,15 @@
+{
+  "name": "Apple — Level 2",
+  "description": "Food collection game. Apple, level 2.",
+  "image": "https://example.com/apple-level-2.png",
+  "attributes": [
+    {
+      "trait_type": "Level",
+      "value": 2
+    },
+    {
+      "trait_type": "Food",
+      "value": "Fruit"
+    }
+  ]
+}
